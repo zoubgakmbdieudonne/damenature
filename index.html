@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dame Nature — Centre capillaire à Yopougon, Abidjan</title>
+<meta name="description" content="Dame Nature, centre capillaire à Yopougon Lubafrique : diagnostic du cuir chevelu, traitement de l'alopécie et des pellicules, soins capillaires sur mesure avec des produits naturels.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/logo.png">
+<style>
+@font-face{font-family:C;font-weight:500;src:url(cormorant-garamond-latin-500-normal.woff2)}
+@font-face{font-family:C;font-weight:500;font-style:italic;src:url(cormorant-garamond-latin-500-italic.woff2)}
+@font-face{font-family:C;font-weight:600;src:url(cormorant-garamond-latin-600-normal.woff2)}
+@font-face{font-family:J;font-weight:400;src:url(jost-latin-400-normal.woff2)}
+@font-face{font-family:J;font-weight:500;src:url(jost-latin-500-normal.woff2)}
+@font-face{font-family:J;font-weight:600;src:url(jost-latin-600-normal.woff2)}
+:root{--choco:#4a2418;--deep:#2b140d;--gold:#b98a4e;--gold2:#d9b57c;--cream:#faf6ef;--sand:#f1e8da;--ink:#2a211c}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:J,system-ui,sans-serif;color:var(--ink);background:var(--cream);font-size:17px;line-height:1.65;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:C,Georgia,serif;font-weight:500;line-height:1.05;color:var(--deep)}
+em{font-style:italic;color:var(--gold)}
+.eyebrow{font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600}
+/* nav */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:.4s}
+header.s{background:rgba(250,246,239,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(74,36,24,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:84px}
+.nav img{height:52px;width:auto}
+.nav ul{display:flex;gap:34px;list-style:none;font-size:15px;font-weight:500}
+.nav ul a{position:relative}.nav ul a:after{content:"";position:absolute;left:0;bottom:-4px;height:1px;width:0;background:var(--gold);transition:.3s}.nav ul a:hover:after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:40px;font-weight:600;font-size:15px;letter-spacing:.02em;transition:.3s;cursor:pointer;border:0}
+.btn-d{background:var(--choco);color:#fff}.btn-d:hover{background:var(--deep);transform:translateY(-2px)}
+.btn-o{border:1px solid var(--choco);color:var(--choco)}.btn-o:hover{background:var(--choco);color:#fff}
+@media(max-width:860px){.nav ul{display:none}.nav .btn{padding:11px 18px;font-size:14px}}
+/* hero */
+.hero{min-height:min(100vh,860px);display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:60px;padding:120px 24px 70px}
+.hero h1{font-size:clamp(46px,5.2vw,76px);margin:22px 0 26px}
+.hero p{font-size:19px;max-width:520px;color:#5a4a40}
+.hero .cta{display:flex;gap:14px;margin-top:38px;flex-wrap:wrap}
+.hero .media{position:relative;height:640px}
+.hero .m1{position:absolute;right:0;top:0;width:78%;height:82%;border-radius:220px 220px 18px 18px;overflow:hidden}
+.hero .m2{position:absolute;left:0;bottom:0;width:46%;height:46%;border-radius:18px;overflow:hidden;border:8px solid var(--cream);box-shadow:0 30px 60px -20px rgba(43,20,13,.35)}
+.hero .m1 img,.hero .m2 img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:zoom 14s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.badge{position:absolute;right:-10px;bottom:70px;background:#fff;border-radius:16px;padding:16px 22px;box-shadow:0 20px 40px -18px rgba(43,20,13,.35);display:flex;gap:14px;align-items:center;animation:float 5s ease-in-out infinite}
+.badge b{font-family:C;font-size:34px;color:var(--choco);line-height:1}.badge span{font-size:13px;line-height:1.3;color:#6b5a4e}
+@keyframes float{50%{transform:translateY(-10px)}}
+@media(max-width:960px){.hero{grid-template-columns:1fr;gap:40px;padding-top:110px}.hero .media{height:460px}.badge{right:6px;bottom:40px}}
+/* marquee */
+.band{background:var(--choco);color:var(--gold2);overflow:hidden;padding:22px 0;white-space:nowrap}
+.band div{display:inline-block;animation:mq 30s linear infinite;font-family:C;font-size:28px;font-style:italic}
+.band span{margin:0 34px;color:#fff;font-style:normal;opacity:.5}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* sections */
+section{padding:120px 0}
+.head{text-align:center;max-width:720px;margin:0 auto 64px}
+.head h2{font-size:clamp(38px,4.6vw,62px);margin-top:14px}
+.head p{margin-top:18px;color:#6b5a4e}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.svc{background:#fff;border-radius:20px;padding:36px 28px;border:1px solid #efe6d8;transition:.4s}
+.svc:hover{transform:translateY(-8px);box-shadow:0 30px 60px -30px rgba(43,20,13,.35);border-color:var(--gold2)}
+.ico{width:58px;height:58px;border-radius:50%;background:var(--sand);display:grid;place-items:center;margin-bottom:24px}
+.ico svg{width:28px;height:28px;stroke:var(--choco);fill:none;stroke-width:1.5}
+.svc h3{font-size:28px;margin-bottom:10px}.svc p{font-size:15.5px;color:#6b5a4e}
+@media(max-width:960px){.services{grid-template-columns:1fr 1fr}}@media(max-width:560px){.services{grid-template-columns:1fr}}
+/* about */
+.about{background:var(--sand)}
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.ab .pic{border-radius:18px;overflow:hidden;height:560px}.ab .pic img{width:100%;height:100%;object-fit:cover}
+.ab h2{font-size:clamp(38px,4.4vw,58px);margin:14px 0 24px}
+.ab p{color:#5a4a40;margin-bottom:16px}
+.ticks{list-style:none;margin:26px 0 34px;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;align-items:flex-start}.ticks li:before{content:"";flex:none;width:22px;height:22px;margin-top:3px;border-radius:50%;background:var(--choco) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
+@media(max-width:960px){.ab{grid-template-columns:1fr;gap:40px}.ab .pic{height:420px}}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;counter-reset:s}
+.step{position:relative;padding-top:24px;border-top:1px solid #e3d6c3}
+.step:before{counter-increment:s;content:"0" counter(s);font-family:C;font-size:64px;color:var(--gold2);line-height:1;display:block;margin-bottom:14px}
+.step h3{font-size:30px;margin-bottom:10px}.step p{color:#6b5a4e}
+@media(max-width:860px){.steps{grid-template-columns:1fr}}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:16px}
+.gal div{border-radius:16px;overflow:hidden}.gal img{width:100%;height:100%;object-fit:cover;transition:1s}.gal div:hover img{transform:scale(1.06)}
+.g1{grid-row:span 2}.g4{grid-column:span 2}
+@media(max-width:860px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:200px}.g4{grid-column:span 2}}
+/* rdv */
+.rdv{background:var(--deep);color:#f3e9da;position:relative;overflow:hidden}
+.rdv .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.rdv h2{color:#fff;font-size:clamp(40px,4.6vw,62px);margin:14px 0 22px}
+.rdv p{color:#d9c8b3}
+.info{margin-top:34px;display:grid;gap:16px;font-size:16px}
+.info div{display:flex;gap:14px;align-items:center}.info svg{width:22px;height:22px;stroke:var(--gold2);fill:none;stroke-width:1.6;flex:none}
+form{background:var(--cream);color:var(--ink);border-radius:22px;padding:40px;display:grid;gap:16px}
+form h3{font-size:32px}
+label{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#7a6656}
+input,select,textarea{width:100%;margin-top:6px;padding:14px 16px;border:1px solid #e3d6c3;border-radius:12px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold)}
+form .btn{justify-content:center;margin-top:6px}
+@media(max-width:960px){.rdv .wrap{grid-template-columns:1fr}form{padding:28px}}
+footer{background:#1d0d08;color:#b9a693;padding:50px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{height:46px;filter:brightness(0) invert(1);opacity:.85}
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.35);transition:.3s}.wa:hover{transform:scale(1.08)}
+.wa svg{width:30px;height:30px;fill:#fff}
+.rv{opacity:0;transform:translateY(40px);transition:1s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+</style>
+</head>
+<body>
+<header id="hd"><div class="wrap nav">
+<a href="#"><img src="img/logo.png" alt="Dame Nature"></a>
+<ul><li><a href="#soins">Nos soins</a></li><li><a href="#institut">L'institut</a></li><li><a href="#galerie">Galerie</a></li><li><a href="#rdv">Contact</a></li></ul>
+<a href="#rdv" class="btn btn-d">Prendre rendez-vous</a>
+</div></header>
+
+<div class="wrap hero">
+<div>
+<div class="eyebrow rv">Centre capillaire · Yopougon, Abidjan</div>
+<h1 class="rv d1">Restaurer la santé et la <em>beauté</em> de vos cheveux, naturellement</h1>
+<p class="rv d2">Diagnostic du cuir chevelu, traitement de l'alopécie et des pellicules, soins sur mesure avec des produits capillaires naturels de qualité. Que vos cheveux soient naturels, défrisés ou locksés.</p>
+<div class="cta rv d3"><a href="#rdv" class="btn btn-d">Réserver mon diagnostic</a><a href="#soins" class="btn btn-o">Découvrir nos soins</a></div>
+</div>
+<div class="media rv d2">
+<div class="m1"><img src="img/fondatrice.webp" alt="La fondatrice de Dame Nature dans l'institut"></div>
+<div class="m2"><img src="img/soin_miel.webp" alt="Soin capillaire naturel au bac"></div>
+<div class="badge"><b>100 %</b><span>de recommandations<br>sur notre page</span></div>
+</div>
+</div>
+
+<div class="band"><div>Diagnostic du cuir chevelu<span>✦</span>Traitement de l'alopécie<span>✦</span>Traitement des pellicules<span>✦</span>Soins sur mesure<span>✦</span>Produits naturels<span>✦</span>Diagnostic du cuir chevelu<span>✦</span>Traitement de l'alopécie<span>✦</span>Traitement des pellicules<span>✦</span>Soins sur mesure<span>✦</span>Produits naturels<span>✦</span></div></div>
+
+<section id="soins"><div class="wrap">
+<div class="head rv"><div class="eyebrow">Nos soins</div><h2>Des solutions <em>naturelles</em> pour des résultats durables</h2><p>Chaque chevelure est unique. Nous commençons toujours par comprendre vos cheveux avant de les traiter.</p></div>
+<div class="services">
+<div class="svc rv"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></div><h3>Diagnostic du cuir chevelu</h3><p>Une analyse précise de votre cuir chevelu pour identifier la cause réelle de vos problèmes.</p></div>
+<div class="svc rv d1"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3c4 4 6 7 6 10a6 6 0 01-12 0c0-3 2-6 6-10z"/></svg></div><h3>Traitement de l'alopécie</h3><p>Un protocole suivi pour freiner la chute et favoriser la repousse, en toute sécurité.</p></div>
+<div class="svc rv d2"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 14c3-1 5 1 8 0s5-1 8 0M4 9c3-1 5 1 8 0s5-1 8 0"/></svg></div><h3>Traitement des pellicules</h3><p>Des soins adaptés pour un cuir chevelu sain, apaisé et débarrassé des démangeaisons.</p></div>
+<div class="svc rv d3"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg></div><h3>Soins sur mesure</h3><p>Cheveux secs, cassants ou abîmés : des soins pensés pour les besoins de votre chevelure.</p></div>
+</div>
+</div></section>
+
+<section id="institut" class="about"><div class="wrap ab">
+<div class="pic rv"><img src="img/salon1.webp" alt="Intérieur de l'institut Dame Nature"></div>
+<div>
+<div class="eyebrow rv">L'institut</div>
+<h2 class="rv d1">La maison qui prend <em>soin</em> de vos cheveux</h2>
+<p class="rv d2">Chez Dame Nature, nous restaurons la santé de vos cheveux avec des produits capillaires naturels et des soins réalisés par une équipe attentive, dans un cadre pensé pour votre confort.</p>
+<ul class="ticks rv d2"><li>Cheveux naturels, défrisés ou locksés</li><li>Produits capillaires naturels de qualité</li><li>Un suivi jusqu'à vos objectifs capillaires</li></ul>
+<a href="#rdv" class="btn btn-d rv d3">Prendre rendez-vous</a>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="head rv"><div class="eyebrow">Votre parcours</div><h2>Comment se passe votre <em>soin</em></h2></div>
+<div class="steps">
+<div class="step rv"><h3>Le diagnostic</h3><p>Nous analysons votre cuir chevelu et vos cheveux pour comprendre leurs vrais besoins.</p></div>
+<div class="step rv d1"><h3>Le soin adapté</h3><p>Nous réalisons le soin qui correspond à votre chevelure, avec nos produits naturels.</p></div>
+<div class="step rv d2"><h3>Le suivi</h3><p>Nous vous accompagnons séance après séance, jusqu'à des résultats durables.</p></div>
+</div>
+</div></section>
+
+<section id="galerie" style="padding-top:0"><div class="wrap">
+<div class="head rv"><div class="eyebrow">Galerie</div><h2>Bienvenue chez <em>Dame Nature</em></h2></div>
+<div class="gal">
+<div class="g1 rv"><img src="img/salon_soir.webp" alt="L'institut le soir"></div>
+<div class="rv d1"><img src="img/soin_rouge.webp" alt="Soin au bac"></div>
+<div class="rv d2"><img src="img/diagnostic.webp" alt="Diagnostic du cuir chevelu"></div>
+<div class="g4 rv d1"><img src="img/salon2.webp" alt="Clientes en soin à l'institut"></div>
+</div>
+</div></section>
+
+<section id="rdv" class="rdv"><div class="wrap">
+<div>
+<div class="eyebrow rv">Rendez-vous</div>
+<h2 class="rv d1">Faites de la santé de vos cheveux une <em>priorité</em></h2>
+<p class="rv d2">Remplissez le formulaire : votre demande arrive directement sur notre WhatsApp et nous vous confirmons votre créneau.</p>
+<div class="info rv d3">
+<div><svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Yopougon Niangon Lubafrique, non loin de la paroisse Saint Matthieu, Abidjan</div>
+<div><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>+225 01 60 22 66 74</div>
+<div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Du lundi au samedi</div>
+</div>
+</div>
+<form id="f" class="rv d2">
+<h3>Réserver un soin</h3>
+<label>Votre nom<input name="n" required placeholder="Votre nom et prénom"></label>
+<label>Le soin souhaité<select name="s"><option>Diagnostic du cuir chevelu</option><option>Traitement de l'alopécie</option><option>Traitement des pellicules</option><option>Soin capillaire sur mesure</option></select></label>
+<label>Jour souhaité<input name="d" type="date"></label>
+<label>Votre message<textarea name="m" rows="3" placeholder="Décrivez votre besoin (facultatif)"></textarea></label>
+<button class="btn btn-d" type="submit">Envoyer sur WhatsApp</button>
+</form>
+</div></section>
+
+<footer><div class="wrap"><img src="img/logo.png" alt="Dame Nature"><div>© 2027 Dame Nature · Centre capillaire · Yopougon, Abidjan</div></div></footer>
+<a class="wa" href="https://wa.me/2250160226674" target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg></a>
+<script>
+const hd=document.getElementById('hd');addEventListener('scroll',()=>hd.classList.toggle('s',scrollY>30));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const f=e.target;
+const t=`Bonjour Dame Nature, je souhaite prendre rendez-vous.\nNom : ${f.n.value}\nSoin : ${f.s.value}${f.d.value?'\nJour souhaité : '+f.d.value:''}${f.m.value?'\nMessage : '+f.m.value:''}`;
+window.open('https://wa.me/2250160226674?text='+encodeURIComponent(t),'_blank')});
+</script>
+</body>
+</html>
